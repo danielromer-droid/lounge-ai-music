@@ -41,3 +41,7 @@ py -3.12 -m venv .venv
 ## Sample
 
 [`../samples/lounge_ai_01.wav`](../samples/lounge_ai_01.wav): 30 s with the default prompt, musicgen-small on CPU (about 7.5 minutes to generate).
+
+## Easiest way (Windows)
+
+Double-click `make_track.bat`, type a description of the music, then choose a length. The track is saved as `track_<date_time>.wav` and plays when it's done.
