@@ -15,3 +15,8 @@ The output is yours to use, royalty-free.
 ## Sample
 
 [`samples/lounge_sunset.mp3`](samples/lounge_sunset.mp3) was generated with `--seed 7 --bpm 86 --bars 48`.
+
+## AI version (Meta MusicGen)
+
+[`musicgen/`](musicgen/) generates lounge music from a text prompt with Meta's free MusicGen model,
+running fully locally (CPU or NVIDIA GPU). See [`musicgen/README.md`](musicgen/README.md).
